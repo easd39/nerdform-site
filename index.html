@@ -1,110 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MuscleNerd - by NerdForm Labs</title>
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #fff;
-      color: #111;
-      height: 100%;
-    }
-
-    .hero {
-      position: relative;
-      width: 100%;
-      height: 100vh;        /* fixăm înălțimea la dimensiunea ecranului */
-      overflow: hidden;     /* ascunde ce iese din ecran */
-    }
-    .hero img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;    /* umple ecranul, păstrează proporțiile */
-      display: block;
-    }
-
-    /* Buton Google Play suprapus pe imagine */
-    .download {
-      position: absolute;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-    .download a img {
-      height: 85px;
-      display: block;
-    }
-
-    /* Linkuri minimaliste sub imagine */
-    .links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 20px;
-      margin-top: 20px;
-      font-size: 15px;
-    }
-    .links a {
-      color: #555;
-      text-decoration: none;
-    }
-    .links a:hover {
-      text-decoration: underline;
-      color: #000;
-    }
-
-    footer {
-      text-align: center;
-      color: #666;
-      font-size: 14px;
-      padding: 20px 10px 30px;
-      margin-top: 10px;
-    }
-
-    @media (max-width: 768px) {
-      .download a img { height: 70px; }
-      .links { font-size: 14px; gap: 16px; }
-    }
-
-    @media (max-width: 480px) {
-      .download a img { height: 60px; }
-      .links { font-size: 13px; gap: 12px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NerdForm Labs</title>
+<meta name="description" content="NerdForm Labs makes Musclepedia and Aquaria, reference apps for training and fishkeeping.">
+<link rel="icon" href="assets/aquaria.png">
+<style>
+  :root { --ink:#16202b; --muted:#5b6b7a; --accent:#1f8a9e; --bg:#f7f9fb; --card:#fff; --border:#e3e8ec; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 24px 72px; }
+  .brand { font-weight:700; letter-spacing:-0.01em; font-size:18px; margin-bottom:56px; }
+  .eyebrow { color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:12px; }
+  .app { display:flex; gap:24px; align-items:flex-start; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; margin-bottom:16px; }
+  .app img { width:88px; height:88px; border-radius:20px; flex:none; }
+  h2 { font-size:26px; margin:0 0 6px; letter-spacing:-0.02em; }
+  p { margin:0; color:var(--muted); }
+  .stores { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+  .btn { display:inline-block; padding:9px 18px; border-radius:999px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:14px; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .links { margin-top:14px; font-size:13px; display:flex; flex-wrap:wrap; gap:4px 16px; }
+  .links a, footer a { color:var(--accent); text-decoration:none; }
+  footer { margin-top:40px; font-size:14px; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 20px; }
+  @media (max-width:520px) { .app { flex-direction:column; } }
+</style>
 </head>
 <body>
+<div class="wrap">
+  <div class="brand">NerdForm Labs</div>
+  <div class="eyebrow">Our apps</div>
 
-  <!-- HERO cu imagine limitată la 100vh -->
-  <div class="hero">
-    <picture>
-      <source media="(max-width: 900px)" srcset="main-mobile.jpg?v=2">
-      <source media="(min-width: 901px)" srcset="main.jpg?v=2">
-      <img src="main.jpg?v=2" alt="MuscleNerd by NerdForm Labs LLC">
-    </picture>
-
-    <div class="download">
-      <a href="https://play.google.com/store/apps/details?id=com.musclenerd.app" target="_blank" rel="noopener">
-        <img
-          src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-          alt="Get it on Google Play">
-      </a>
+  <section class="app">
+    <img src="assets/musclepedia.png" alt="Musclepedia app icon">
+    <div>
+      <h2>Musclepedia</h2>
+      <p>An exercise and muscle encyclopedia. Learn which muscles every exercise works and train with confidence.</p>
+      <div class="stores">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.musclenerd.app">Google Play</a>
+      </div>
+      <div class="links">
+        <a href="musclepedia/support.html">Support</a>
+        <a href="musclepedia/privacy.html">Privacy Policy</a>
+        <a href="musclepedia/terms.html">Terms of Service</a>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Linkuri sub imagine -->
-  <div class="links">
-    <a href="support.html">Support</a>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="terms.html">Terms of Service</a>
-  </div>
+  <section class="app">
+    <img src="assets/aquaria.png" alt="Aquaria app icon">
+    <div>
+      <h2>Aquaria</h2>
+      <p>An interactive aquarium encyclopedia. Build the ideal tank and understand the impact of every decision before you buy a fish.</p>
+      <div class="stores">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.nerdformlabs.aquaria">Google Play</a>
+        <a class="btn alt" href="https://apps.apple.com/app/id6789087508">App Store</a>
+      </div>
+      <div class="links">
+        <a href="aquaria/support.html">Support</a>
+        <a href="aquaria/privacy.html">Privacy Policy</a>
+        <a href="aquaria/terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </section>
 
   <footer>
-    © 2025 NerdForm Labs LLC
+    <span>© 2026 NerdForm Labs LLC</span>
+    <a href="mailto:nerdformlabs@gmail.com">nerdformlabs@gmail.com</a>
   </footer>
-
+</div>
 </body>
 </html>

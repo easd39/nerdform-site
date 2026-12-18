@@ -1,343 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aquaria - Privacy Policy</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
-            background: #f2f8f9;
-        }
-        .container {
-            background: white;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #1F8A9E;
-            border-bottom: 3px solid #1F8A9E;
-            padding-bottom: 15px;
-            margin-bottom: 10px;
-        }
-        h2 {
-            color: #1D1D1F;
-            margin-top: 35px;
-            margin-bottom: 15px;
-            font-size: 24px;
-        }
-        h3 {
-            color: #1D1D1F;
-            margin-top: 20px;
-            margin-bottom: 10px;
-            font-size: 18px;
-        }
-        .subtitle {
-            color: #666;
-            font-style: italic;
-            margin-bottom: 30px;
-        }
-        .contact-box {
-            background: #f2f8f9;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 30px;
-            border-left: 4px solid #1F8A9E;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-            background: white;
-        }
-        th, td {
-            padding: 12px;
-            text-align: left;
-            border: 1px solid #ddd;
-        }
-        th {
-            background: #1F8A9E;
-            color: white;
-            font-weight: 600;
-        }
-        tr:nth-child(even) {
-            background: #f9f9f9;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        a {
-            color: #1F8A9E;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .highlight {
-            background: #eaf6f8;
-            border-left: 4px solid #1F8A9E;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 50px;
-            padding-top: 20px;
-            border-top: 1px solid #ddd;
-            color: #666;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Aquaria</title>
+<style>
+  :root {
+    --ink: #16202b;
+    --muted: #5b6b7a;
+    --accent: #1f8a9e;
+    --bg: #f7f9fb;
+    --card: #ffffff;
+    --border: #e3e8ec;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header.page {
+    margin-bottom: 40px;
+  }
+  header.page .eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 0 0 14px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 14px; color: var(--ink); }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .contact-box {
+    background: #eef7f8;
+    border: 1px solid #cfe8ec;
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  footer.page {
+    margin-top: 48px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  h3 { font-size: 15px; margin: 18px 0 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 14px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="subtitle">Aquaria · Last updated: September 18, 2026</p>
+<div class="wrap">
 
-        <p>
-            NerdForm Labs LLC ("Company", "we", "us", or "our") operates the Aquaria mobile application ("App").
-            Aquaria is an interactive aquarium encyclopedia — a reference and planning tool for fishkeeping hobbyists.
-            This Privacy Policy explains how we collect, use, store, and protect your information when you use our App.
-        </p>
+  <header class="page">
+    <div class="eyebrow">Aquaria</div>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: December 18, 2026</div>
+  </header>
 
-        <h2>1. Information We Collect</h2>
+  <div class="card">
+    <p>NerdForm Labs LLC ("Company", "we", "us", or "our") operates the Aquaria mobile application ("App"). Aquaria is an interactive aquarium encyclopedia &mdash; a reference and planning tool for fishkeeping hobbyists. This Privacy Policy explains how we collect, use, store, and protect your information when you use our App.</p>
+  </div>
 
-        <h3>1.1 Account Information</h3>
-        <p>
-            Aquaria does not require you to create an account. There is no sign-up, sign-in, or profile of any kind —
-            you can use the entire App, including your wishlist and "My Fish" list, without ever providing us any
-            identifying information.
-        </p>
+  <div class="card">
+    <h2>1. Information We Collect</h2>
+    <h3>1.1 Account Information</h3>
+    <p>Aquaria does not require you to create an account. There is no sign-up, sign-in, or profile of any kind &mdash; you can use the entire App, including your wishlist and "My Fish" list, without ever providing us any identifying information.</p>
+    <h3>1.2 Contact / Support Messages</h3>
+    <p>If you use the "Contact us" feature (in Settings or from the "Can't find your fish?" card on Discover), we receive:</p>
+    <ul>
+      <li>The message you type (feature request, bug report, question, or missing-species request)</li>
+      <li>Your email address, only if you choose to include it so we can reply</li>
+    </ul>
+    <p>If you leave the email field blank, we have no way of identifying you or responding &mdash; the message is simply informational feedback to us.</p>
+    <h3>1.3 Advertising Data</h3>
+    <p>Aquaria shows ads (via Google AdMob) to free users, and offers an optional one-time purchase ("Aquaria Pro") that removes ads and unlocks extra content. To do this, the App and its ad/purchase partners may collect or process:</p>
+    <ul>
+      <li>Your device's advertising identifier (Android Advertising ID / iOS IDFA), used to show and measure ads</li>
+      <li>Ad interaction data (impressions, clicks) and basic device/app information (device model, OS version, app version, general/coarse location derived from IP, language)</li>
+      <li>Purchase and subscription status (e.g. whether "Aquaria Pro" is active), processed by our billing partner RevenueCat and by Google Play / the App Store &mdash; Aquaria does not receive or store your payment card details</li>
+    </ul>
+    <p>On EEA/UK devices, we ask for your consent before showing personalized ads, using Google's User Messaging Platform. You can change your ad choices at any time from Settings &rarr; Ad privacy options inside the App.</p>
+    <h3>1.4 Analytics Data</h3>
+    <p>We use Mixpanel to understand how the App is used (e.g. which screens are opened, which features are used, app opens/updates) so we can improve it. This includes a randomly generated device identifier and basic usage events &mdash; it is not tied to your name or contact details unless you separately email us through the Contact form.</p>
+    <h3>1.5 Information We Do NOT Collect</h3>
+    <ul>
+      <li>Name, account credentials, or any sign-up information</li>
+      <li>Precise (GPS-level) location data</li>
+      <li>Contacts or address book</li>
+      <li>Camera or photo library access</li>
+      <li>Your payment card or bank details (handled entirely by Google Play / the App Store and RevenueCat)</li>
+    </ul>
+  </div>
 
-        <h3>1.2 Contact / Support Messages</h3>
-        <p>If you use the "Contact us" feature (in Settings or from the "Can't find your fish?" card on Discover), we receive:</p>
-        <ul>
-            <li>The message you type (feature request, bug report, question, or missing-species request)</li>
-            <li>Your email address, <strong>only if you choose to include it</strong> so we can reply</li>
-        </ul>
-        <p>
-            If you leave the email field blank, we have no way of identifying you or responding — the message is simply
-            informational feedback to us.
-        </p>
+  <div class="card">
+    <h2>2. Data Stored on Your Device</h2>
+    <p>Your wishlist, the fish you mark as owned (with quantities), and your language and unit preferences (cm/inches, &deg;C/&deg;F, liters/gallons) are stored locally on your device so the App remains usable across sessions. This data is never transmitted to us and is removed automatically if you uninstall the App or clear its storage.</p>
+  </div>
 
-        <h3>1.3 Advertising Data</h3>
-        <p>
-            Aquaria shows ads (via Google AdMob) to free users, and offers an optional one-time purchase
-            ("Aquaria Pro") that removes ads and unlocks extra content. To do this, the App and its ad/purchase
-            partners may collect or process:
-        </p>
-        <ul>
-            <li>Your device's advertising identifier (Android Advertising ID / iOS IDFA), used to show and measure ads</li>
-            <li>Ad interaction data (impressions, clicks) and basic device/app information (device model, OS version, app version, general/coarse location derived from IP, language)</li>
-            <li>Purchase and subscription status (e.g. whether "Aquaria Pro" is active), processed by our billing partner RevenueCat and by Google Play / the App Store — Aquaria does not receive or store your payment card details</li>
-        </ul>
-        <p>
-            On EEA/UK devices, we ask for your consent before showing personalized ads, using Google's User
-            Messaging Platform. You can change your ad choices at any time from
-            <strong>Settings → Ad privacy options</strong> inside the App.
-        </p>
+  <div class="card">
+    <h2>3. How We Use Your Information</h2>
+    <table>
+      <tr><th>Data</th><th>Purpose</th><th>Retention</th></tr>
+      <tr><td>Support/contact message</td><td>Read, respond to, and act on feedback, bug reports, or feature requests</td><td>Until resolved, or until you ask us to delete it</td></tr>
+      <tr><td>Optional email address</td><td>Reply to your message, if provided</td><td>Until resolved, or until you ask us to delete it</td></tr>
+      <tr><td>Wishlist / "My Fish" list / preferences</td><td>Local app functionality only &mdash; never sent to us</td><td>Stored on your device until you delete the App</td></tr>
+    </table>
+    <p><strong>No accounts, no sale of data:</strong> Aquaria has no login system, and we never sell your personal information. The App does use Google AdMob (ads) and Mixpanel (analytics) as described in sections 1.3&ndash;1.4 above, and RevenueCat/the app stores to process the optional "Aquaria Pro" purchase.</p>
+  </div>
 
-        <h3>1.4 Analytics Data</h3>
-        <p>
-            We use Mixpanel to understand how the App is used (e.g. which screens are opened, which features are
-            used, app opens/updates) so we can improve it. This includes a randomly generated device identifier and
-            basic usage events — it is not tied to your name or contact details unless you separately email us
-            through the Contact form.
-        </p>
+  <div class="card">
+    <h2>4. Third-Party Services</h2>
+    <p>The App relies on the following third-party services:</p>
+    <table>
+      <tr><th>Service</th><th>Provider</th><th>Data Shared</th><th>Purpose</th></tr>
+      <tr><td>EmailJS</td><td>EmailJS Inc.</td><td>Your support message and optional email address</td><td>Delivers your message to our support inbox without routing it through our own servers</td></tr>
+      <tr><td>Google Fonts</td><td>Google LLC</td><td>Your device's IP address (standard web request)</td><td>Loads the App's typefaces at runtime</td></tr>
+      <tr><td>Google AdMob</td><td>Google LLC</td><td>Advertising ID, ad interaction data, device/app info, general location (IP-based)</td><td>Shows and measures in-app ads to free users; consent is collected first for EEA/UK users</td></tr>
+      <tr><td>Mixpanel</td><td>Mixpanel Inc.</td><td>Device identifier, app usage events (screens viewed, features used)</td><td>Helps us understand how the App is used so we can improve it</td></tr>
+      <tr><td>RevenueCat</td><td>RevenueCat, Inc.</td><td>Purchase/subscription status, anonymized purchase receipts</td><td>Verifies and manages the optional "Aquaria Pro" purchase across devices</td></tr>
+    </table>
+    <p>Each third-party service is governed by its own privacy policy:</p>
+    <ul>
+      <li><a href="https://www.emailjs.com/legal/privacy-policy/" target="_blank" rel="noopener">EmailJS Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener">Mixpanel Privacy Policy</a></li>
+      <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
+    </ul>
+  </div>
 
-        <h3>1.5 Information We Do NOT Collect</h3>
-        <ul>
-            <li>Name, account credentials, or any sign-up information</li>
-            <li>Precise (GPS-level) location data</li>
-            <li>Contacts or address book</li>
-            <li>Camera or photo library access</li>
-            <li>Your payment card or bank details (handled entirely by Google Play / the App Store and RevenueCat)</li>
-        </ul>
+  <div class="card">
+    <h2>5. Data Storage and Security</h2>
+    <p>We use industry-standard security measures to protect your data, including:</p>
+    <ul>
+      <li>Encrypted data transmission (HTTPS/TLS) for the Contact form</li>
+      <li>No server-side database of our own &mdash; we don't store more than we need to answer your message</li>
+    </ul>
+    <p>While we take reasonable precautions, no method of electronic storage or transmission is 100% secure. We cannot guarantee absolute security of your data.</p>
+  </div>
 
-        <h2>2. Data Stored on Your Device</h2>
-        <p>
-            Your wishlist, the fish you mark as owned (with quantities), and your language and unit preferences
-            (cm/inches, °C/°F, liters/gallons) are stored locally on your device so the App remains usable across
-            sessions. This data is never transmitted to us and is removed automatically if you uninstall the App or
-            clear its storage.
-        </p>
+  <div class="card">
+    <h2>6. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access:</strong> Ask us what information (if any) we hold about you.</li>
+      <li><strong>Deletion:</strong> Ask us to delete any message you've sent us, by contacting us at <a href="mailto:nerdformlabs@gmail.com">nerdformlabs@gmail.com</a>.</li>
+      <li><strong>Opt-Out:</strong> Simply don't include your email when contacting us, or don't use the Contact feature at all &mdash; every other part of the App works without sending us anything.</li>
+      <li><strong>Ad choices:</strong> Manage or withdraw ad-personalization consent any time from Settings &rarr; Ad privacy options in the App, or purchase "Aquaria Pro" to remove ads entirely. You can also review your device-level ad settings at <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ad Settings</a>, and (EEA/UK users) at <a href="https://www.youronlinechoices.com" target="_blank" rel="noopener">Your Online Choices</a>.</li>
+    </ul>
+  </div>
 
-        <h2>3. How We Use Your Information</h2>
+  <div class="card">
+    <h2>6a. European Economic Area / UK Users (GDPR)</h2>
+    <p>If you are located in the EEA, UK, or Switzerland, we process the data described above under the following legal bases: your consent (for personalized ads and analytics, collected via an in-app consent form before any such data is processed), our legitimate interest (for non-personalized ads, fraud prevention, and improving the App), and performance of a contract (for processing your optional "Aquaria Pro" purchase). In addition to the rights listed above, you have the right to lodge a complaint with your local data protection authority. You may withdraw consent at any time from Settings &rarr; Ad privacy options without affecting the lawfulness of processing before withdrawal.</p>
+  </div>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Data</th>
-                    <th>Purpose</th>
-                    <th>Retention</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Support/contact message</td>
-                    <td>Read, respond to, and act on feedback, bug reports, or feature requests</td>
-                    <td>Until resolved, or until you ask us to delete it</td>
-                </tr>
-                <tr>
-                    <td>Optional email address</td>
-                    <td>Reply to your message, if provided</td>
-                    <td>Until resolved, or until you ask us to delete it</td>
-                </tr>
-                <tr>
-                    <td>Wishlist / "My Fish" list / preferences</td>
-                    <td>Local app functionality only — never sent to us</td>
-                    <td>Stored on your device until you delete the App</td>
-                </tr>
-            </tbody>
-        </table>
+  <div class="card">
+    <h2>7. Children's Privacy</h2>
+    <p>The App is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information through the Contact form, please contact us at <a href="mailto:nerdformlabs@gmail.com">nerdformlabs@gmail.com</a> and we will delete it.</p>
+  </div>
 
-        <div class="highlight">
-            <strong>ℹ️ No accounts, no sale of data:</strong> Aquaria has no login system, and we never sell your
-            personal information. The App does use Google AdMob (ads) and Mixpanel (analytics) as described in
-            sections 1.3–1.4 above, and RevenueCat/the app stores to process the optional "Aquaria Pro" purchase.
-        </div>
+  <div class="card">
+    <h2>8. California Residents (CCPA)</h2>
+    <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act:</p>
+    <ul>
+      <li>Right to know what personal information is collected and how it is used.</li>
+      <li>Right to request deletion of personal information.</li>
+      <li>Right to opt-out of the sale of personal information. We do not sell your personal information.</li>
+      <li>Right to non-discrimination for exercising your privacy rights.</li>
+    </ul>
+  </div>
 
-        <h2>4. Third-Party Services</h2>
-        <p>The App relies on the following third-party services:</p>
+  <div class="card">
+    <h2>9. International Users</h2>
+    <p>The App is operated from the United States. If you use the App from outside the U.S., data you send us through the Contact form may be transferred to and processed in the United States. By using the Contact feature, you consent to this transfer.</p>
+  </div>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Service</th>
-                    <th>Provider</th>
-                    <th>Data Shared</th>
-                    <th>Purpose</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>EmailJS</td>
-                    <td>EmailJS Inc.</td>
-                    <td>Your support message and optional email address</td>
-                    <td>Delivers your message to our support inbox without routing it through our own servers</td>
-                </tr>
-                <tr>
-                    <td>Google Fonts</td>
-                    <td>Google LLC</td>
-                    <td>Your device's IP address (standard web request)</td>
-                    <td>Loads the App's typefaces at runtime</td>
-                </tr>
-                <tr>
-                    <td>Google AdMob</td>
-                    <td>Google LLC</td>
-                    <td>Advertising ID, ad interaction data, device/app info, general location (IP-based)</td>
-                    <td>Shows and measures in-app ads to free users; consent is collected first for EEA/UK users</td>
-                </tr>
-                <tr>
-                    <td>Mixpanel</td>
-                    <td>Mixpanel Inc.</td>
-                    <td>Device identifier, app usage events (screens viewed, features used)</td>
-                    <td>Helps us understand how the App is used so we can improve it</td>
-                </tr>
-                <tr>
-                    <td>RevenueCat</td>
-                    <td>RevenueCat, Inc.</td>
-                    <td>Purchase/subscription status, anonymized purchase receipts</td>
-                    <td>Verifies and manages the optional "Aquaria Pro" purchase across devices</td>
-                </tr>
-            </tbody>
-        </table>
+  <div class="card">
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time &mdash; for example, if we add optional cloud sync or account features in the future. The "Last updated" date at the top indicates when the policy was last revised. Your continued use of the App after changes are posted constitutes acceptance.</p>
+  </div>
 
-        <p>Each third-party service is governed by its own privacy policy:</p>
-        <ul>
-            <li><a href="https://www.emailjs.com/legal/privacy-policy/" target="_blank">EmailJS Privacy Policy</a></li>
-            <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-            <li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank">Mixpanel Privacy Policy</a></li>
-            <li><a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat Privacy Policy</a></li>
-        </ul>
-
-        <h2>5. Data Storage and Security</h2>
-        <p>We use industry-standard security measures to protect your data, including:</p>
-        <ul>
-            <li>Encrypted data transmission (HTTPS/TLS) for the Contact form</li>
-            <li>No server-side database of our own — we don't store more than we need to answer your message</li>
-        </ul>
-        <p>
-            While we take reasonable precautions, no method of electronic storage or transmission is 100% secure.
-            We cannot guarantee absolute security of your data.
-        </p>
-
-        <h2>6. Your Rights</h2>
-        <p>You have the right to:</p>
-        <ul>
-            <li><strong>Access:</strong> Ask us what information (if any) we hold about you.</li>
-            <li><strong>Deletion:</strong> Ask us to delete any message you've sent us, by contacting us at
-                <a href="mailto:contact@nerdform.org">contact@nerdform.org</a>.</li>
-            <li><strong>Opt-Out:</strong> Simply don't include your email when contacting us, or don't use the Contact
-                feature at all — every other part of the App works without sending us anything.</li>
-            <li><strong>Ad choices:</strong> Manage or withdraw ad-personalization consent any time from
-                <strong>Settings → Ad privacy options</strong> in the App, or purchase "Aquaria Pro" to remove ads
-                entirely. You can also review your device-level ad settings at
-                <a href="https://adssettings.google.com/" target="_blank">Google Ad Settings</a>, and (EEA/UK users)
-                at <a href="https://www.youronlinechoices.eu/" target="_blank">Your Online Choices</a>.</li>
-        </ul>
-
-        <h2>6a. European Economic Area / UK Users (GDPR)</h2>
-        <p>
-            If you are located in the EEA, UK, or Switzerland, we process the data described above under the
-            following legal bases: your <strong>consent</strong> (for personalized ads and analytics, collected via
-            an in-app consent form before any such data is processed), our <strong>legitimate interest</strong> (for
-            non-personalized ads, fraud prevention, and improving the App), and <strong>performance of a contract</strong>
-            (for processing your optional "Aquaria Pro" purchase). In addition to the rights listed above, you have
-            the right to lodge a complaint with your local data protection authority. You may withdraw consent at
-            any time from <strong>Settings → Ad privacy options</strong> without affecting the lawfulness of
-            processing before withdrawal.
-        </p>
-
-        <h2>7. Children's Privacy</h2>
-        <p>
-            The App is not intended for children under 13 years of age. We do not knowingly collect personal
-            information from children under 13. If you believe a child has provided us with personal information
-            through the Contact form, please contact us at
-            <a href="mailto:contact@nerdform.org">contact@nerdform.org</a> and we will delete it.
-        </p>
-
-        <h2>8. California Residents (CCPA)</h2>
-        <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act:</p>
-        <ul>
-            <li>Right to know what personal information is collected and how it is used.</li>
-            <li>Right to request deletion of personal information.</li>
-            <li>Right to opt-out of the sale of personal information. <strong>We do not sell your personal information.</strong></li>
-            <li>Right to non-discrimination for exercising your privacy rights.</li>
-        </ul>
-
-        <h2>9. International Users</h2>
-        <p>
-            The App is operated from the United States. If you use the App from outside the U.S., data you send us
-            through the Contact form may be transferred to and processed in the United States. By using the Contact
-            feature, you consent to this transfer.
-        </p>
-
-        <h2>10. Changes to This Policy</h2>
-        <p>
-            We may update this Privacy Policy from time to time — for example, if we add optional cloud sync or
-            account features in the future. The "Last updated" date at the top indicates when the policy was last
-            revised. Your continued use of the App after changes are posted constitutes acceptance.
-        </p>
-
-        <h2>11. Contact Us</h2>
-        <div class="contact-box">
-            <p>For questions, concerns, or data requests, contact us at:</p>
-            <p><strong>Email:</strong> <a href="mailto:contact@nerdform.org">contact@nerdform.org</a></p>
-        </div>
-
-        <div class="footer">
-            <p>© 2026 NerdForm Labs LLC</p>
-        </div>
+  <div class="card">
+    <h2>11. Contact Us</h2>
+    <div class="contact-box">
+      <p style="margin-bottom:0;">
+        For questions, concerns, or data requests, contact us at
+        <a href="mailto:nerdformlabs@gmail.com">nerdformlabs@gmail.com</a>.
+      </p>
     </div>
+  </div>
+
+  <footer class="page">
+    &copy; 2026 NerdForm Labs LLC
+  </footer>
+
+</div>
 </body>
 </html>
